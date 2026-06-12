@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agronegócio Sustentável | Inovação e Futuro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Agronegócio Brasileiro</h1>
+    <p>Rumo à sustentabilidade e inovação tecnológica.</p>
+</header>
+
+<div class="container">
+    <main class="main-card">
+        <section class="intro-text">
+            <p>O agronegócio é um dos setores mais importantes da economia brasileira. O Brasil está entre os maiores produtores e exportadores de alimentos do mundo, destacando-se na produção de soja, milho, café, açúcar, carnes e diversos outros produtos agrícolas. Além de contribuir significativamente para o Produto Interno Bruto (PIB), o setor gera milhões de empregos diretos e indiretos e desempenha um papel fundamental na segurança alimentar global.</p>
+        </section>
+
+        <section>
+            <p>Entretanto, o crescimento da produção agropecuária traz desafios ambientais importantes. Questões como o desmatamento, a degradação do solo, o uso excessivo de recursos hídricos e a emissão de gases de efeito estufa exigem que o setor adote práticas mais sustentáveis. Nesse contexto, a sustentabilidade tornou-se uma necessidade não apenas ambiental, mas também econômica e social.</p>
+        </section>
+
+        <div class="grid-strategies">
+            <div class="strategy-card" onclick="toggleDetail('tech')">
+                <h3>🚜 Tecnologia e Produtividade</h3>
+                <p>Uma das principais formas de tornar o agronegócio mais sustentável é investir em tecnologias que aumentem a produtividade...</p>
+                <div id="tech" class="hidden">
+                    <br>
+                    <p>A agricultura de precisão, por exemplo, utiliza sensores, drones e sistemas de monitoramento para aplicar insumos de maneira mais eficiente, reduzindo desperdícios e impactos ambientais.</p>
+                </div>
+            </div>
+
+            <div class="strategy-card" onclick="toggleDetail('rec')">
+                <h3>🌱 Recuperação de Áreas</h3>
+                <p>Outra estratégia importante é a recuperação de áreas degradadas. Muitas terras já apresentam baixa produtividade...</p>
+                <div id="rec" class="hidden">
+                    <br>
+                    <p>A recuperação dessas áreas permite ampliar a produção sem promover novos desmatamentos. Além disso, sistemas integrados, como a Integração Lavoura-Pecuária-Floresta (ILPF), favorecem a conservação do solo e a captura de carbono.</p>
+                </div>
+            </div>
+
+            <div class="strategy-card" onclick="toggleDetail('water')">
+                <h3>💧 Gestão de Recursos</h3>
+                <p>O uso racional da água também é fundamental. Métodos modernos de irrigação ajudam a reduzir o consumo hídrico...</p>
+                <div id="water" class="hidden">
+                    <br>
+                    <p>Como o gotejamento e o monitoramento da umidade do solo. Práticas como o plantio direto e a rotação de culturas contribuem para a manutenção da fertilidade do solo e redução da erosão.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="interactive-section">
+            <h2>O Caminho para o Futuro</h2>
+            <p id="conclusion-text" class="hidden">
+                Além das ações no campo, a sustentabilidade depende do compromisso de toda a cadeia produtiva. Empresas, produtores, governos e consumidores precisam atuar de forma conjunta. Em conclusão, o agronegócio brasileiro possui grande potencial para crescer alinhado com práticas sustentáveis que garantam a conservação do meio ambiente e a qualidade de vida das futuras gerações.
+            </p>
+            <button class="btn-action" onclick="showConclusion()">Ler Conclusão Completa</button>
+        </div>
+    </main>
+</div>
+
+<footer>
+    <p>&copy; Tecnologia, Eficiência e Responsabilidade.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
