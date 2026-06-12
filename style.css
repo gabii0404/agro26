@@ -1,0 +1,177 @@
+/* CSS - Estilização e Design */
+:root {
+    --primary: #2d5a27;
+    --secondary: #6ea03c;
+    --accent: #f4a261;
+    --light: #f9fbf9;
+    --dark: #333;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--light);
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--white);
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+header p {
+    font-size: 1.2rem;
+    max-width: 700px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: -50px auto 50px;
+    padding: 0 20px;
+}
+
+.main-card {
+    background: var(--white);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.intro-text {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    border-left: 5px solid var(--secondary);
+    padding-left: 20px;
+}
+
+.grid-strategies {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.strategy-card {
+    background: #fff;
+    border: 1px solid #eee;
+    padding: 25px;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.strategy-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    border-color: var(--secondary);
+}
+
+.strategy-card h3 {
+    color: var(--primary);
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.interactive-section {
+    background: var(--primary);
+    color: white;
+    padding: 40px;
+    border-radius: 15px;
+    margin-top: 40px;
+    text-align: center;
+}
+
+.btn-action {
+    background: var(--accent);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1rem;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn-action:hover {
+    background: #e76f51;
+}
+
+footer {
+    background: var(--dark);
+    color: #aaa;
+    text-align: center;
+    padding: 30px;
+    margin-top: 50px;
+}
+
+.hidden {
+    display: none;
+}
+
+.fade-in {
+    animation: fadeIn 0.8s forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+    header h1 { font-size: 2.2rem; }
+    .container { margin-top: -20px; }
+}
+
+// Função para mostrar/esconder detalhes nos cards
+function toggleDetail(id) {
+    const element = document.getElementById(id);
+    if (element.classList.contains('hidden')) {
+        element.classList.remove('hidden');
+        element.classList.add('fade-in');
+    } else {
+        element.classList.add('hidden');
+    }
+}
+
+// Função para revelar a conclusão com efeito
+function showConclusion() {
+    const text = document.getElementById('conclusion-text');
+    const btn = document.querySelector('.btn-action');
+    
+    text.classList.remove('hidden');
+    text.classList.add('fade-in');
+    
+    btn.innerText = "Investindo em Inovação";
+    btn.style.backgroundColor = "#2d5a27";
+    btn.disabled = true;
+}
+
+// Efeito simples de boas-vindas no console
+console.log("Página do Agronegócio Brasileiro carregada com sucesso!");
